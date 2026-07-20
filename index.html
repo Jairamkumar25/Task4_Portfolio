@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Task 4</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">Jairam<span>Kumar</span></div>
+
+        <ul class="nav-links">
+
+            <li><a href="#home">Home</a></li>
+
+            <li><a href="#about">About</a></li>
+
+            <li><a href="#skills">Skills</a></li>
+
+            <li><a href="#projects">Projects</a></li>
+
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <h1>Hello, I'm <span>Jairam Kumar</span></h1>
+
+            <h2>ECE Student | Aspiring Frontend Developer</h2>
+
+            <p>
+                Passionate about building responsive and interactive
+                websites using HTML, CSS and JavaScript.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="btn">
+                    View Projects
+                </a>
+
+                <a href="#contact" class="btn secondary-btn">
+                    Contact Me
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="about" class="section">
+
+        <h2>About Me</h2>
+
+        <div class="about-container">
+
+            <div class="about-image">
+
+                <img src="Images/pexels-pixabay-33045.jpg" alt="Profile">
+
+            </div>
+
+            <div class="about-text">
+
+                <p>
+
+                    Hello! I'm Jairam Kumar, currently pursuing a Bachelor's degree in
+                    Electronics and Communication Engineering.
+
+                </p>
+
+                <p>
+
+                    I enjoy building responsive and interactive web applications using
+                    HTML, CSS and JavaScript. Through internships and personal projects,
+                    I'm continuously improving my frontend development skills and learning
+                    new technologies.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="skills" class="section">
+
+        <h2>Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+
+                <i class="fa-brands fa-html5"></i>
+
+                <h3>HTML</h3>
+
+                <p>Building structured and semantic web pages.</p>
+
+            </div>
+
+            <div class="skill-card">
+
+                <i class="fa-brands fa-css3-alt"></i>
+
+                <h3>CSS</h3>
+
+                <p>Designing responsive layouts with Flexbox, Grid and animations.</p>
+
+            </div>
+
+            <div class="skill-card">
+
+                <i class="fa-brands fa-js"></i>
+
+                <h3>JavaScript</h3>
+
+                <p>Adding interactivity using DOM manipulation and modern JavaScript.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="projects" class="section">
+
+        <h2>Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+
+                <h3>Weather Dashboard</h3>
+
+                <p>
+
+                    Responsive Weather Dashboard using HTML, CSS, JavaScript and Open-Meteo API.
+
+                </p>
+
+            </div>
+
+            <div class="project-card">
+
+                <h3>To-Do Application</h3>
+
+                <p>
+
+                    JavaScript To-Do application with Local Storage.
+
+                </p>
+
+                <a href="#todo" class="btn">Open App</a>
+
+            </div>
+
+            <div class="project-card">
+
+                <h3>Product Listing</h3>
+
+                <p>
+
+                    Product catalog with search, filtering
+                    and sorting functionality.
+
+                </p>
+
+                <a href="#products" class="btn">View Store</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="todo" class="section">
+
+        <h2>To-Do App</h2>
+
+        <div class="todo-container">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter a new task..."
+            >
+
+            <button id="addTaskBtn">
+                Add Task
+            </button>
+
+            <ul id="taskList"></ul>
+
+        </div>
+
+    </section>
+
+    <section id="products" class="section">
+
+        <h2>Product Store</h2>
+
+        <div class="product-controls">
+
+            <input
+                type="text"
+                id="searchBox"
+                placeholder="Search products..."
+            >
+
+            <select id="sortProducts">
+
+                <option value="default">
+                    Sort Products
+                </option>
+
+                <option value="low">
+                    Price: Low to High
+                </option>
+
+                <option value="high">
+                    Price: High to Low
+                </option>
+
+            </select>
+
+        </div>
+
+        <div id="productContainer" class="product-container">
+
+        </div>
+
+    </section>
+
+    <section id="contact" class="section">
+
+        <h2>Contact Me</h2>
+
+        <div class="contact-info">
+
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                jairamkumarkarre4@gmail.com
+            </p>
+
+            <p>
+
+                <i class="fa-brands fa-github"></i>
+
+                <a href="https://github.com/Jairamkumar25" target="_blank">
+
+                github.com/Jairamkumar25
+
+                </a>
+
+            </p>
+
+            <p>
+
+                <i class="fa-brands fa-linkedin"></i>
+
+                <a href="https://www.linkedin.com/in/jairam-karre-2a54b1289/" target="_blank">
+
+                linkedin.com/in/jairam-karre-2a54b1289
+
+                </a>
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>
+
+            © 2026 Jairam Kumar | 
+            Built with HTML, CSS & JavaScript
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
